@@ -1,5 +1,11 @@
 # Casos de uso
-imagen con los casos de uso
+![image](https://github.com/tcowes/pedigroup/assets/102646749/88b0b134-2289-4306-a622-4ce9909904f5)
+
+# Armar un pedido de comida
+* Un usuario desde un grupo de Telegram le manda un mensaje al bot para armar un pedido.
+* El bot arma un chat individual con cada miembro para registrar los pedidos individuales.
+* Cada usuario realiza su pedido al bot.
+* Una vez el bot recibe todos los pedidos, vuelve al chat del grupo para visualizar el pedido completo.
 
 # Diagrama de arquitectura
 imagen con el diagrama
