@@ -11,4 +11,4 @@
 ![image](https://github.com/tcowes/pedigroup/assets/102646749/91489c1c-c2b0-4f54-87b2-eb1563eaa42e)
 
 # PPT
-link a la ppt que armemos para la presentación
+[Link](https://docs.google.com/presentation/d/1TFgV80BizUeNQxE8Irb-NFehaomz2Yd4ZnArHCiJxzk/edit#slide=id.g1f543c64803_0_156) a la presentación
