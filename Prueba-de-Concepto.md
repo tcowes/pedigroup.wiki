@@ -3,7 +3,7 @@
 
 # Armar un pedido de comida
 * Un usuario desde un grupo de Telegram le manda un mensaje al bot para armar un pedido.
-* El bot arma un chat individual con cada miembro para registrar los pedidos individuales.
+* El bot indica a los usuarios como tienen que hacer para registrar los pedidos individuales.
 * Cada usuario realiza su pedido al bot.
 * Una vez el bot recibe todos los pedidos, vuelve al chat del grupo para visualizar el pedido completo.
 
