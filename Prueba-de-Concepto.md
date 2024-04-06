@@ -8,7 +8,7 @@
 * Una vez el bot recibe todos los pedidos, vuelve al chat del grupo para visualizar el pedido completo.
 
 # Diagrama de arquitectura
-![image](https://github.com/tcowes/pedigroup/assets/102646749/f02cf382-9670-4d1a-af52-c676e5400fcc)
+![image](https://github.com/tcowes/pedigroup/assets/102646749/91489c1c-c2b0-4f54-87b2-eb1563eaa42e)
 
 # PPT
 link a la ppt que armemos para la presentación
