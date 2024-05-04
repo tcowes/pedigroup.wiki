@@ -1,5 +1,5 @@
 # Casos de uso
-![image](https://github.com/tcowes/pedigroup/assets/50001475/3c8e38f0-548f-4382-bb84-10f379a1ed58)
+![image](https://github.com/tcowes/pedigroup/assets/50001475/20e32765-594e-437e-b361-052b18fb22b1)
 
 
 ## Pedir en mas de un grupo en simultaneo
