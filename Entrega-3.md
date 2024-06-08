@@ -10,11 +10,14 @@
 * Se selecciona el grupo para el que queremos consultar
 * El bot muestra los últimos 5 pedidos hechos por ese usuario en ese grupo, diferenciados por fecha de pedido
 
-## Modificar pedidos en el momento
+## Modificar pedidos finalizados
+* Se inicia un pedido de comida en un grupo de Telegram.
+* Una vez finalizado el pedido individual se puede modificar tanto la cantidad como el producto seleccionado.
+
+## Modificar pedidos individuales en el momento
 * Se inicia un pedido de comida en un grupo de Telegram.
 * Cada miembro del grupo inicia su pedido individual, seleccionando uno de los restaurantes favoritos del grupo.
-* Se puede modificar tanto la cantidad como el producto de los pedidos individuales que va sumando cada usuario.
-* Se finaliza el pedido de comida en el grupo.
+* Se puede iterar entre las selecciones para cambiar de restaurante o producto en el momento.
 
 ## Ver precio estimado total
 * Se inicia un pedido de comida en un grupo de Telegram.
