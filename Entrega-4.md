@@ -26,4 +26,14 @@
 ## Testing e2e
 Para poder ejecutar las pruebas de testing con Telegram se debe añadir un chromedriver.exe en la carpeta /test_e2e (o modificar la linea 9 del archivo test_e2e.py para que use su navegador favorito, por ejemplo firefox), el mismo debe ser la version actual del navegador que se tenga instalado en el equipo.
 
+Para ver la version actual del navegador se debe ir al apartado Configuración > Acerca de Chrome, se debería ver la siguiente información.
+
+![image](https://github.com/tcowes/pedigroup/assets/102646749/c416c404-db5d-4db6-b3be-315d2fcfde23)
+
+Se recomienda tener actualizado con la versión actual y descargar el driver de la misma desde la siguiente página https://googlechromelabs.github.io/chrome-for-testing/
+
+En el apartado Stable buscar el driver de su Sistema Operativo.
+
+![image](https://github.com/tcowes/pedigroup/assets/102646749/fa3346cf-d7b0-454d-b277-7fe0ba8d59ef)
+
 Una vez se cuenta con el archivo se ejecutan las prueban con el comando **python test_e2e.py**, se debera loguear manualmente a una cuenta de Telegram durante el proceso y estar en el grupo PediTest, el cual es el utilizado durante las pruebas.
