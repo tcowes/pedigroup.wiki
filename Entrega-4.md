@@ -21,3 +21,9 @@
 ## Visualizar la cantidad total de productos y el precio estimado de un pedido individual
 * Se inicia un pedido de comida en un grupo de Telegram.
 * Una vez finalizado el pedido individual se visualiza la cantidad de productos pedida y el precio estimado para que cada usuario sepa cuanto puede llegar a gastar.
+
+##
+## Testing e2e
+Para poder ejecutar las pruebas de testing con Telegram se debe añadir un chromedriver.exe en la carpeta /test_e2e (o modificar la linea 9 del archivo test_e2e.py para que use su navegador favorito, por ejemplo firefox), el mismo debe ser la version actual del navegador que se tenga instalado en el equipo.
+
+Una vez se cuenta con el archivo se ejecutan las prueban con el comando **python test_e2e.py**, se debera loguear manualmente a una cuenta de Telegram durante el proceso y estar en el grupo PediTest, el cual es el utilizado durante las pruebas.
