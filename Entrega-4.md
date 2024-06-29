@@ -1,5 +1,5 @@
 # Casos de uso
-![image](https://github.com/tcowes/pedigroup/assets/50001475/536a8c2b-7b4c-4ed0-bd62-a6f0a3ccf9b1)
+![image](https://github.com/tcowes/pedigroup/assets/50001475/a13f2dfa-1e64-46b2-8460-7e75976ba75b)
 
 ## Visualizar la cantidad total de productos pedidos en un pedido grupal
 * Se inicia un pedido de comida en un grupo de Telegram.
