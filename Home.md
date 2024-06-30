@@ -1,4 +1,4 @@
 Welcome to the pedigroup wiki!
 
 ### Diagrama de Entidad-Relación
-![](https://drive.google.com/file/d/1IZ_Y7UHix8YDvZkvUahwhjK2Ggskt8AE/view?usp=drive_link)
+![DER Pedigroup drawio](https://github.com/tcowes/pedigroup/assets/50001475/cc7cc026-3ad0-432c-87bc-20b3ea66eb28)
