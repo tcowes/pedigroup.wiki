@@ -42,4 +42,4 @@ Pararse dentro de /src y levantar el servidor de Django:
 Levantar el bot en una terminal separada:
 ```python manage.py run_telegram_bot```
 
-Una vez se cuenta con el archivo, y con el servidor de Django y el bot levantados, se ejecutan las pruebas con el comando ```python test_e2e.py```, se deberá loguear manualmente a una cuenta de Telegram durante el proceso y estar en el grupo PediTest, el cual es el utilizado durante las pruebas.
+Una vez se cuenta con el archivo, y con el servidor de Django y el bot levantados, pararse dentro de /test_e2e y ejecutar el comando ```python test_e2e.py```, se deberá loguear manualmente a una cuenta de Telegram durante el proceso y estar en el grupo PediTest, el cual es el utilizado durante las pruebas.
